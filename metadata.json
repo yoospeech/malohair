@@ -1,0 +1,6 @@
+{
+  "name": "AI 헤어살롱",
+  "description": "정면·측면 2장 사진 분석, 가상 헤어스타일 체험, 설명과 함께하는 헤어 커트 시뮬레이션, 한국어 음성 AI 헤어 상담을 제공하는 앱입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
